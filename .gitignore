@@ -1,0 +1,30 @@
+# Data and generated results
+/02_Data/02_Analysis_Data/
+/02_Data/01_Reference_Data/MC/
+/02_Data/01_Reference_Data/Genome_Assemblies/*
+!/02_Data/01_Reference_Data/Genome_Assemblies/*.py
+/03_Results/
+/04_Figures/
+/05_Manuscript/
+/06_Documentation/
+
+# Local environments and sensitive files
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+*.partial
+*.log
+*.bak
+*~
+.ipynb_checkpoints/
+
+# Deposited data archive
+/UMP_Reproducibility_Data.zip
+/UMP_Data_Manifest.json
+/README_Data.md
